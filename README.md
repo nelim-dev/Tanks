@@ -22,7 +22,7 @@
 |---|---|
 | ![Игровое поле](screenshots/screenshot_1.jpg) | ![Бой](screenshots/screenshot_2.jpg) |
 
-| Интерфейс игроков (HUD) | Анимация гибели танка |
+| Гибель танка | Уворот танка |
 |---|---|
 | ![Гибель танка](screenshots/screenshot_3.jpg) | ![Танк увернулся](screenshots/screenshot_4.jpg) |
 
